@@ -7,6 +7,9 @@ name: Docker
 
 on:
   workflow_dispatch:
+  schedule:
+    # Weekly rebuild Fridays at 06:00 UTC to pick up Debian/PHP/Apache security updates
+    - cron: '0 6 * * 5'
   push:
     branches: [ "master" ]
     # Publish semver tags as releases.
