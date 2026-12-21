@@ -1,2 +1,2 @@
-FROM php:8.3.36-apache
+FROM php:8.6.1-apache
 COPY www/ /var/www/html/
